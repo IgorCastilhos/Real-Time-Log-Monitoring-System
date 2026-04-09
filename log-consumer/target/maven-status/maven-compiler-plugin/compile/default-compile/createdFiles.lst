@@ -1,0 +1,7 @@
+com/logmonitor/consumer/infrastructure/redis/RedisCriticalLogRepository.class
+com/logmonitor/consumer/web/CriticalLogController.class
+com/logmonitor/consumer/infrastructure/kafka/KafkaConsumerConfig.class
+com/logmonitor/consumer/application/LogFilterService.class
+com/logmonitor/consumer/infrastructure/kafka/KafkaLogEventConsumer.class
+com/logmonitor/consumer/application/CriticalLogRepository.class
+com/logmonitor/consumer/LogConsumerApplication.class

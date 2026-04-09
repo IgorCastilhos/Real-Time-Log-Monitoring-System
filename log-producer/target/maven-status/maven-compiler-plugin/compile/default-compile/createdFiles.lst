@@ -1,0 +1,4 @@
+com/logmonitor/producer/simulation/LogSimulationRunner.class
+com/logmonitor/producer/LogProducerApplication.class
+com/logmonitor/producer/infrastructure/kafka/KafkaLogEventPublisher.class
+com/logmonitor/producer/application/LogEventPublisher.class

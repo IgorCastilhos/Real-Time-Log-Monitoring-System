@@ -1,0 +1,4 @@
+/Users/igor/Documents/Unisinos/2026/algoritmos_e_programacao_grafos_hashing_e_heaps/log-monitoring-system/log-producer/src/main/java/com/logmonitor/producer/LogProducerApplication.java
+/Users/igor/Documents/Unisinos/2026/algoritmos_e_programacao_grafos_hashing_e_heaps/log-monitoring-system/log-producer/src/main/java/com/logmonitor/producer/application/LogEventPublisher.java
+/Users/igor/Documents/Unisinos/2026/algoritmos_e_programacao_grafos_hashing_e_heaps/log-monitoring-system/log-producer/src/main/java/com/logmonitor/producer/infrastructure/kafka/KafkaLogEventPublisher.java
+/Users/igor/Documents/Unisinos/2026/algoritmos_e_programacao_grafos_hashing_e_heaps/log-monitoring-system/log-producer/src/main/java/com/logmonitor/producer/simulation/LogSimulationRunner.java

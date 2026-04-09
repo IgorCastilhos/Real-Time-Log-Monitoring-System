@@ -1,0 +1,7 @@
+/Users/igor/Documents/Unisinos/2026/algoritmos_e_programacao_grafos_hashing_e_heaps/log-monitoring-system/log-consumer/src/main/java/com/logmonitor/consumer/LogConsumerApplication.java
+/Users/igor/Documents/Unisinos/2026/algoritmos_e_programacao_grafos_hashing_e_heaps/log-monitoring-system/log-consumer/src/main/java/com/logmonitor/consumer/application/CriticalLogRepository.java
+/Users/igor/Documents/Unisinos/2026/algoritmos_e_programacao_grafos_hashing_e_heaps/log-monitoring-system/log-consumer/src/main/java/com/logmonitor/consumer/application/LogFilterService.java
+/Users/igor/Documents/Unisinos/2026/algoritmos_e_programacao_grafos_hashing_e_heaps/log-monitoring-system/log-consumer/src/main/java/com/logmonitor/consumer/infrastructure/kafka/KafkaConsumerConfig.java
+/Users/igor/Documents/Unisinos/2026/algoritmos_e_programacao_grafos_hashing_e_heaps/log-monitoring-system/log-consumer/src/main/java/com/logmonitor/consumer/infrastructure/kafka/KafkaLogEventConsumer.java
+/Users/igor/Documents/Unisinos/2026/algoritmos_e_programacao_grafos_hashing_e_heaps/log-monitoring-system/log-consumer/src/main/java/com/logmonitor/consumer/infrastructure/redis/RedisCriticalLogRepository.java
+/Users/igor/Documents/Unisinos/2026/algoritmos_e_programacao_grafos_hashing_e_heaps/log-monitoring-system/log-consumer/src/main/java/com/logmonitor/consumer/web/CriticalLogController.java
